@@ -9,9 +9,9 @@ env:
 jobs:
   test:
     env: 
-      MONGODB_CLUSTER_ADDRESS: mongodb+srv://daljeet-db-user:<db_password>@cluster0.tgrsbgx.mongodb.net/?appName=Cluster0
+      MONGODB_CLUSTER_ADDRESS: cluster0.tgrsbgx.mongodb.net
       MONGODB_USERNAME: daljeet-db-user
-      MONGODB_PASSWORD: tHW6t%C2%A35j%5D6%29%3E>
+      MONGODB_PASSWORD: 2w5K1uN
       PORT: 8080
     environment: testing
     runs-on: ubuntu-latest
